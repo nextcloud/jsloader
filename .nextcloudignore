@@ -9,6 +9,5 @@ composer.lock
 krankerl.toml
 psalm.xml
 README.md
-REUSE.toml
 tests
 vendor
